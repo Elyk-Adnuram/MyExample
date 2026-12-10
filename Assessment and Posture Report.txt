@@ -1,0 +1,83 @@
+Assessment and Posture Report:
+
+Ibanda Regional Clinic:
+
+1.Organizational Profile
+
+Ibanda Regional Clinic is amid-sized outpatient healthcare facility employing 140 clinical and administrative staff.
+
+ The clinic manages sensitive Electronic Health Records, billing system, and medical diagnostic devices 
+
+thus making data confidentiality, integrity, and availability critical to patient safety and regulatory compliance.
+
+2.Exposure Assessment
+
+An initial exposure assessment identified three primary vulnerabilities and threat areas:
+
+1.Phishing and Credential Compromise:
+
+Front-desk and billing staff handle high volumes of external emails daily, creating a  high risk of credential
+
+ harvesting and ransomware delivery via social engineering.
+
+2.Third-Party Vendor Access: External IT and medical equipment vendors utilise remote access tools to
+
+ perform maintenance, posing a supply-chain threat if vendor credentials are compromised.
+
+3.Unpatched Legacy Medical Devices: Several diagnostic machines run on outdated, unsupported operating systems that
+
+ cannot receive standard security patches, exposing the internal network to lateral movement.
+
+3) Current Security Posture 
+
+Ibanda Regional clinic's security posture is moderately mature but reactive. Technical controls include 
+
+perimeter firewalls, endpoint antivirus software, and role-based access control and the clinic's culture of 
+
+security awareness remains weak. Staff don't receive only brief phishing training thus leading to inconsistent
+
+ adherence to security protocols during busy clinic shifts.
+
+4)Configuration and Installation
+
+Weaknesses
+
+a)Lack of Network Segmentation. Diagnostic medical devices share the same flat local area network(LAN) as 
+
+administrative workstations and guest Wi-Fi.
+
+!)Mitigation: implement Virtual Local Area Network(VLANS) and strict Firewall rules to isolate medical devices 
+
+from general corporate traffic.
+
+b)Single-Factor Authentication on Remote Access: Remote vendor portals and staff webmail rely on password without 
+
+Multi-factor Authentication(MFA).
+
+11) Mitigation: Enforce phishing-resistant MFA across all remote and privileged accounts.
+
+5.Ethical Dimensions of Software Licensing and Compliance 
+
+Adhering to software licensing agreements is both a legal requirement and ethical obligation. Using unlicensed or 
+
+pirated software deprives developers of fair compensation and exposes patient data to severe risk, an  authorized 
+
+software lacks official security updates and often contains embedded malware. 
+
+6) Defence-in-Depth interaction 
+
+a)Control Frameworks for example NIST,CSF,ISO provide the structure blueprint, defining what technical and
+
+ administrative safeguards must be implemented across networks, endpoint.
+
+b)Organization Policies translate those framework standards into clear enforceable rules tailored to the clinic's
+
+ daily workflows 
+
+c)Organizational Culture: this ensure that those policies are actively practiced rather than bypassed. When leadership champions security and provides
+
+ regular training ,staff become an active human firewall-reporting suspicious emails and following procedures therefore by reinforcing technical controls 
+
+and closing gaps that technology alone cannot prevent.
+
+Reference: NIST CSFT, SP800-53, NIST SP800-63B 
